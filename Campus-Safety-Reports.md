@@ -1,3 +1,3 @@
 [Golden Gate University 2015 street-smarts-annual-security-report](https://drive.google.com/open?id=0BwyY5Kh-DVEdUVhvSFdGOGVQREk)
 
-Notes: See page 8, under the heading "PREPARING THE ANNUAL DISCLOSURE OF CRIME STATISTICS" for a use case.
+Notes: See page 8 for GGU's data-gathering use case, under the heading "PREPARING THE ANNUAL DISCLOSURE OF CRIME STATISTICS". See page 26 for the formatted table of statistics under the heading "ANNUAL SECURITY REPORT". See page 32 for a diagram showing how GGU defines its geographic reporting area.
