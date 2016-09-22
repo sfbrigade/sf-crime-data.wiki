@@ -18,7 +18,7 @@ Notes: Stats start on page 70 (2012) and 74 (2013, 2014). There is an interestin
 
 [UCSF 2015 annualsecurityreport](https://drive.google.com/file/d/0BwyY5Kh-DVEdX1M5dHItTjRQUzA/view?usp=sharing)
 
-Notes: Stats are also published as a separate, much smaller download. [UCSF 2015 clery_crime_stats_2012-2014](https://drive.google.com/file/d/0BwyY5Kh-DVEdcUhxRDV5bGZpbTA/view?usp=sharing)
+Notes: Stats start on page 38 and are also published as a separate, much smaller download: [UCSF 2015 clery_crime_stats_2012-2014](https://drive.google.com/file/d/0BwyY5Kh-DVEdcUhxRDV5bGZpbTA/view?usp=sharing)
 
 [USF 2015 asr2015_final](https://drive.google.com/file/d/0BwyY5Kh-DVEdS2ZZLTRHd25BZGc/view?usp=sharing)
 
