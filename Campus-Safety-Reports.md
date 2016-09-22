@@ -9,3 +9,11 @@ Notes: See page 34 for the formatted statistics tables.
 [SFSU 2015 Campus_Security_Report_Current](https://drive.google.com/file/d/0BwyY5Kh-DVEdd0J1MHk1MlAxakk/view?usp=sharing)
 
 Notes: Stats tables start on page 50.
+
+[Stanford 2015 Almanac](https://drive.google.com/file/d/0BwyY5Kh-DVEdOUk3OEZGVXNoS2s/view?usp=sharing)
+
+Notes: Stats start on page 70 (2012) and 74 (2013, 2014). There is an interesting data mapping exercise starting on page 78.
+
+[USF 2015 asr2015_final](https://drive.google.com/file/d/0BwyY5Kh-DVEdS2ZZLTRHd25BZGc/view?usp=sharing)
+
+Notes: Stats tables start on page 25.
