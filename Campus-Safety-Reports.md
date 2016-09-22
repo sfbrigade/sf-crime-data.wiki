@@ -8,4 +8,4 @@ Notes: See page 34 for the formatted statistics tables.
 
 [SFSU 2015 Campus_Security_Report_Current](https://drive.google.com/file/d/0BwyY5Kh-DVEdd0J1MHk1MlAxakk/view?usp=sharing)
 
-Notes: 
+Notes: Stats tables start on page 50.
