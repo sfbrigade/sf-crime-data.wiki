@@ -10,15 +10,15 @@ Key details from the law that are believed to be pertinent to this project inclu
 
 (i) of **the following criminal offenses** reported to campus security authorities or local police agencies:
 
-(I) murder;
-(II) sex offenses, forcible or nonforcible;
-(III) robbery;
-(IV) aggravated assault;
-(V) burglary;
-(VI) motor vehicle theft;
-(VII) manslaughter;
-(VIII) arson;
-(IX) arrests or persons referred for campus disciplinary action for liquor law violations, drug-related violations, and weapons possession; and
+* (I) murder;
+* (II) sex offenses, forcible or nonforcible;
+* (III) robbery;
+* (IV) aggravated assault;
+* (V) burglary;
+* (VI) motor vehicle theft;
+* (VII) manslaughter;
+* (VIII) arson;
+* (IX) arrests or persons referred for campus disciplinary action for liquor law violations, drug-related violations, and weapons possession; and
 
 (ii) of the crimes described in subclauses (I) through (VIII) of clause (i), of larceny-theft, simple assault, intimidation, and destruction, damage, or vandalism of property, and of other crimes involving bodily injury to any person, in which the victim is intentionally selected because of the actual or perceived race, gender, religion, national origin, sexual orientation, gender identity,,[2] ethnicity, or disability of the victim that are reported to campus security authorities or local police agencies, which data shall be collected and reported according to category of prejudice; and
 
